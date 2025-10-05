@@ -1,0 +1,64 @@
+body {
+  font-family: "Segoe UI", "Noto Sans JP", sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 15px;
+  width: 240px;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-align: center;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+input, select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 3px rgba(74, 144, 226, 0.5);
+}
+
+button {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #4a90e2, #357ABD);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #5aa0f2, #4688c5);
+}
+
+button:active {
+  transform: scale(0.98);
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <h1>ATS自動入力</h1>
+
+    <div class="form-group">
+      <label for="atsSelect">ATSを選択</label>
+      <select id="atsSelect">
+        <option value="rikunabi">リクナビ</option>
+        <option value="HRMOS">HRMOS</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="recordId">ZohoレコードID</label>
+      <input id="recordId" placeholder="例: 1234567890">
+    </div>
+
+    <button id="fetchBtn">Zohoから取得して入力</button>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

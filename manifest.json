@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "ats自動入力",
+  "version": "1.0",
+  "description": "zohocrmのレコードを取得し自動でatsにマッピングします",
+  "permissions": ["activeTab", "scripting","storage"],
+  "host_permissions": [
+    "https://www.zohoapis.jp/*",
+    "https://accounts.zoho.jp/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://ats.hrtech.rikunabi.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
